@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethiopian Airlines — Flight Search</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-main">Ethiopian</span>
+        <span class="brand-sub">የኢትዮጵያ</span>
+      </div>
+      <nav class="top-nav">
+        <a href="#search-section">Search</a>
+        <a href="#deals-section">Deals</a>
+        <a href="#result-section">Summary</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="search-section" class="search-hero">
+      <div class="container">
+        <h1>Book Flights with <span class="brand-green">Ethiopian Airlines</span></h1>
+
+        <form id="et-search-form" class="booking-card">
+          <div class="top-options">
+            <select id="trip-type" aria-label="Trip Type">
+              <option value="Round Trip">Round Trip</option>
+              <option value="One Way">One Way</option>
+            </select>
+
+            <select id="cabin-passenger" aria-label="Passengers and Cabin Class">
+              <option value="1 Passenger(s), Economy Class">1 Passenger(s), Economy Class</option>
+              <option value="2 Passenger(s), Economy Class">2 Passenger(s), Economy Class</option>
+              <option value="1 Passenger(s), Business Class">1 Passenger(s), Business Class</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="origin">From</label>
+            <select id="origin" required>
+              <option value="">Select Origin</option>
+              <option value="Addis Ababa (ADD)">Addis Ababa (ADD)</option>
+              <option value="Bahir Dar (BJR)">Bahir Dar (BJR)</option>
+              <option value="Gondar (GDQ)">Gondar (GDQ)</option>
+              <option value="Hawassa (AWA)">Hawassa (AWA)</option>
+              <option value="Dire Dawa (DIR)">Dire Dawa (DIR)</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="destination">To</label>
+            <select id="destination" required>
+              <option value="">Select Destination</option>
+              <option value="Bahir Dar (BJR)">Bahir Dar (BJR)</option>
+              <option value="Addis Ababa (ADD)">Addis Ababa (ADD)</option>
+              <option value="Nairobi (NBO)">Nairobi (NBO)</option>
+              <option value="Dubai (DXB)">Dubai (DXB)</option>
+              <option value="Frankfurt (FRA)">Frankfurt (FRA)</option>
+            </select>
+          </div>
+
+          <div class="date-row">
+            <div class="input-group">
+              <label for="departure-date">Departure</label>
+              <input type="date" id="departure-date" value="2026-12-05" required />
+            </div>
+
+            <div class="input-group" id="return-group">
+              <label for="return-date">Return</label>
+              <input type="date" id="return-date" value="2026-12-12" />
+            </div>
+          </div>
+
+          <button type="submit" class="btn-search">SEARCH</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="result-section" class="result-section">
+      <div class="container">
+        <h2>Flight Search &amp; Booking Summary</h2>
+        <div id="search-output" class="result-box">
+          Choose your origin, destination, and dates above, then click <strong>SEARCH</strong> or pick a deal below.
+        </div>
+      </div>
+    </section>
+
+    <section id="deals-section" class="deals-section">
+      <div class="container">
+        <h2>Popular Flight Deals</h2>
+        <div class="deals-grid">
+          <article class="deal-card">
+            <div class="deal-route">Addis Ababa (ADD) to Bahir Dar (BJR)</div>
+            <div class="deal-meta">Dec 5, 2026 - Dec 12, 2026</div>
+            <div class="deal-fare">From <strong>ETB 12,371*</strong></div>
+            <button
+              type="button"
+              class="btn-book"
+              data-from="Addis Ababa (ADD)"
+              data-to="Bahir Dar (BJR)"
+              data-fare="ETB 12,371*"
+            >
+              BOOK NOW
+            </button>
+          </article>
+
+          <article class="deal-card">
+            <div class="deal-route">Addis Ababa (ADD) to Nairobi (NBO)</div>
+            <div class="deal-meta">Dec 4, 2026 - Dec 9, 2026</div>
+            <div class="deal-fare">From <strong>ETB 111,646*</strong></div>
+            <button
+              type="button"
+              class="btn-book"
+              data-from="Addis Ababa (ADD)"
+              data-to="Nairobi (NBO)"
+              data-fare="ETB 111,646*"
+            >
+              BOOK NOW
+            </button>
+          </article>
+
+          <article class="deal-card">
+            <div class="deal-route">Addis Ababa (ADD) to Dubai (DXB)</div>
+            <div class="deal-meta">Dec 10, 2026 - Dec 18, 2026</div>
+            <div class="deal-fare">From <strong>ETB 98,500*</strong></div>
+            <button
+              type="button"
+              class="btn-book"
+              data-from="Addis Ababa (ADD)"
+              data-to="Dubai (DXB)"
+              data-fare="ETB 98,500*"
+            >
+              BOOK NOW
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Ethiopian Airlines Search Frontend Practice — HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
